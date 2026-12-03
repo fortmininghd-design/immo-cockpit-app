@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-12-03T01:08:28.737Z",
+  "layers": [
+    {
+      "id": "A2",
+      "name": "Verwaltungsgrenzen (Gemeinde/Kreis/Land) inkl. Einwohnerzahl (EWZ) und Fläche (KFL)",
+      "source_name": "BKG VG250-EW (Stand 31.12.2025)",
+      "source_url": "https://gdz.bkg.bund.de/index.php/default/verwaltungsgebiete-1-250-000-mit-einwohnerzahlen-ebenen-stand-31-12-vg250-ew-ebenen-31-12.html",
+      "license": "dl-de/by-2-0",
+      "attribution": "© GeoBasis-DE / BKG (2025)",
+      "retrieved_at": "2026-12-03",
+      "valid_for": "31.12.2025",
+      "states": [
+        "BW",
+        "BY",
+        "HE",
+        "RP",
+        "SN",
+        "TH"
+      ],
+      "features": 7072,
+      "missingPopulation": 171,
+      "zipMd5": "0b27116a2d4599b07241f3ba84d31c73",
+      "files": [
+        {
+          "file": "gemeinden.json",
+          "bytes": 3229035,
+          "sha256": "3bb586ece7afcbe3569a86b4e310bfa5c7afd4b9683ed80211ce2b8f80d7a6b7"
+        },
+        {
+          "file": "kreise.json",
+          "bytes": 495190,
+          "sha256": "1da27bc187708033ea28e0ab826c60b215d0341a2fc2006999cda7b8c659b3bf"
+        },
+        {
+          "file": "laender.json",
+          "bytes": 132853,
+          "sha256": "aa0f2a9cab9d276b43c86bc2e25a7d8e1579a0fa2aa7177eb8a8436ac44ba670"
+        }
+      ]
+    },
+    {
+      "id": "E1E2",
+      "name": "Zensus 2022: Ø Nettokaltmiete €/m², Leerstandsquote, Eigentümerquote je Gemeinde",
+      "source_name": "Statistische Ämter des Bundes und der Länder, Zensus 2022 – Regionaltabelle Gebäude und Wohnungen",
+      "source_url": "https://www.destatis.de/static/DE/zensus/gitterdaten/Regionaltabelle_Gebaeude_Wohnungen.xlsx",
+      "license": "dl-de/by-2-0",
+      "attribution": "Zensus 2022 © Statistische Ämter des Bundes und der Länder",
+      "retrieved_at": "2026-12-03",
+      "valid_for": "15.05.2022 (Basisniveau)",
+      "features": 6897,
+      "withRent": 6803,
+      "missingGemeinden": 4,
+      "xlsxSha256": "82da8578a4657e20752b436a756ed27846c77f96e3f7333bdea7f4fe29a8b551",
+      "files": [
+        {
+          "file": "zensus.json",
+          "bytes": 197935,
+          "sha256": "7ec27e676be8cb11c3628b6e4754e0dfb1dbb3643af57774756568644ab5e389"
+        }
+      ]
+    }
+  ]
+}

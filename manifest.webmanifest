@@ -1,0 +1,39 @@
+{
+  "name": "Immo-Cockpit",
+  "short_name": "Immo-Cockpit",
+  "description": "Immobilien-Investments finden, analysieren, finanzieren und betreuen.",
+  "start_url": "/immo-cockpit-app/",
+  "scope": "/immo-cockpit-app/",
+  "display": "standalone",
+  "background_color": "#f4f6f7",
+  "theme_color": "#0f4c5c",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "/immo-cockpit-app/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/immo-cockpit-app/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/immo-cockpit-app/apple-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "share_target": {
+    "action": "/immo-cockpit-app/deals/teilen/",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Immo-Cockpit</title><script>
+(function(){var b="/immo-cockpit-app",p=location.pathname,m=p.slice(b.length).match(new RegExp("^/(bestand|deals)/([^/_][^/]*)/?$"));
+if(m){var q=location.search?"&"+location.search.slice(1):"";location.replace(b+"/"+m[1]+"/_/?id="+encodeURIComponent(decodeURIComponent(m[2]))+q+location.hash);}
+else{location.replace(b+"/");}})();
+</script>
