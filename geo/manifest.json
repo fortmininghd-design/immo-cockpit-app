@@ -59,6 +59,27 @@
           "sha256": "7ec27e676be8cb11c3628b6e4754e0dfb1dbb3643af57774756568644ab5e389"
         }
       ]
+    },
+    {
+      "id": "INKAR",
+      "name": "Demografie und Arbeitsmarkt: Bevölkerungsentwicklung, Wanderungssaldo, SV-Beschäftigte, Pendlersaldo (Gemeinde); Arbeitslosenquote, BBSR-Bevölkerungsprognose 2045 (Kreis)",
+      "source_name": "BBSR – INKAR 2025 (Indikatoren und Karten zur Raum- und Stadtentwicklung); Prognose: BBSR-Raumordnungsprognose 2045",
+      "source_url": "https://www.bbr-server.de/imagemap/inkar/download/inkar_2025.zip",
+      "license": "dl-de/by-2-0",
+      "attribution": "INKAR 2025 © BBSR Bonn",
+      "retrieved_at": "2026-12-04",
+      "valid_for": "2023 (Gebietsstand 31.12.2023); Prognose Basis 2022",
+      "gemeinden": 6898,
+      "kreise": 237,
+      "missingGemeinden": 3,
+      "zipSha256": "82f6923a4bdce8f3d084a65574f5b8781391fa8a1a608ab4f366ca903b485bcc",
+      "files": [
+        {
+          "file": "inkar.json",
+          "bytes": 297716,
+          "sha256": "182551d1f2bc2cbbf12f67356a21dc4223acdd1fe24d8bd1a11b35c041fb9e01"
+        }
+      ]
     }
   ]
 }
