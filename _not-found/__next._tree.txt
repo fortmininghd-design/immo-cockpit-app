@@ -1,4 +1,4 @@
-:HL["/immo-cockpit-app/_next/static/chunks/1gxkjrv8_5898.css","style"]
+:HL["/immo-cockpit-app/_next/static/chunks/021taw1hmkhb5.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"Cby46f8vCiTnGku1DjirX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gt0pyiOxhTsx89Rd1NGTS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
